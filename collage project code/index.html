@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Management</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1> Hotel Management App</h1>
+<p id="showTotalRooms"></p>
+
+<div class="wrapper">
+   <div class="checkRoomAvailForm">
+      <h3>Check if a Room is Available</h3>
+      <label for="checkRoomAvail">Enter Room No.</label>
+      <input id="checkRoomAvail" type="text" value="" placeholder="e.g. 1">
+      <!--<br>-->
+      <input id="checkRoomAvailBtn" type="button" value="Check">
+      <!--<br>-->
+      <p id="checkRoomAvailStatus"></p>
+   </div>
+
+   <div class="addOccupantForm">
+      <h3>Register an Occupant</h3>
+      <label for="addOccupantName">Enter Full Name</label>
+      <input id="addOccupantName" type="text" value="" placeholder="e.g. John Doe">
+      <!--<br>-->
+      <label for="addOccupantRoomNo">Enter Room No.</label>
+      <input id="addOccupantRoomNo" type="text" value="" placeholder="e.g. 1">
+      <!--<br>-->
+      <input id="addOccupantBtn" type="button" value="Add Occupant">
+      <!--<br>-->
+      <p id="addOccupantStatus"></p>
+   </div>
+
+   <div class="clearRoomForm">
+      <h3>Clear Room</h3>
+      <label for="clearRoomNo">Enter Room No.</label>
+      <input id="clearRoomNo" type="text" value="" placeholder="e.g. 1">
+      <!--<br>-->
+      <input id="clearRoomBtn" type="button" value="Clear">
+      <!--<br>-->
+      <p id="clearRoomStatus"></p>
+   </div>
+
+   <div class="searchOccupantForm">
+      <h3>Check who is staying in which Room</h3>
+      <label for="searchOccupant">Enter Room No. or Occupant's Full Name</label>
+      <input id="searchOccupant" type="text" value="" placeholder="e.g. 1 or John Doe">
+      <!--<br>-->
+      <input id="searchOccupantBtn" type="button" value="Search">
+      <!--<br>-->
+      <p id="searchOccupantStatus"></p>
+   </div>
+</div>
+
+<div class="record">
+   <h3><span>Record </span><input id="clearAllBtn" type="button" value="Clear All"></h3>
+   <p id="recordList"></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
